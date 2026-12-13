@@ -35,7 +35,7 @@ python src/merchant_activity_v2_scalable.py --source-dir source_data --output-di
 python -m unittest discover -s tests
 ```
 
-The results are already in [output/v2/](output/v2/):
+The output reference results are available in [output/v2/](output/v2/):
 
 | File | Contents |
 | --- | --- |
