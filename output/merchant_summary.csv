@@ -1,0 +1,9 @@
+merchant_id,merchant_name,completed_sales_usd,completed_refunds_usd,refund_to_sales_pct,pending_refunds_usd,late_completed_refunds_usd,completed_sale_count,completed_refund_count,pending_refund_count,risk_level,latest_screening_id,latest_screening_result,latest_screening_checked_at
+M101,Maple Supply,300.00,20.00,6.67,0.00,0.00,3,1,0,LOW,S001,CLEAR,2026-02-01T10:00:00Z
+M102,Cedar Goods,425.00,100.00,23.53,0.00,0.00,3,2,0,MEDIUM,S002,CONFIRMED_MATCH,2026-02-02T10:00:00Z
+M103,Blue Peak,300.00,40.00,13.33,0.00,0.00,3,1,0,LOW,S003,CLEAR,2026-02-03T10:00:00Z
+M104,Harbor Retail,1200.00,500.00,41.67,0.00,300.00,3,2,0,HIGH,S004,POSSIBLE_MATCH,2026-02-04T10:00:00Z
+M105,Juniper Shop,300.00,20.00,6.67,0.00,0.00,3,1,0,MEDIUM,S006,CLEAR,2026-02-05T10:00:00Z
+M106,Northline Market,600.00,150.00,25.00,25.00,0.00,3,1,1,MEDIUM,S007,CLEAR,2026-02-06T10:00:00Z
+M107,Bright Cart,240.00,45.00,18.75,0.00,0.00,3,2,0,LOW,S008,CLEAR,2026-02-07T10:00:00Z
+M108,Westfield Store,600.00,60.00,10.00,0.00,0.00,3,1,0,LOW,S009,CLEAR,2026-02-08T10:00:00Z

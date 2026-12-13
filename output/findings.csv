@@ -1,0 +1,6 @@
+finding_type,rank,merchant_id,merchant_name,detail
+HIGHEST_REFUND_PCT,1,M104,Harbor Retail,"Completed refunds are 41.67% of completed sales (500.00 / 1200.00 USD). Includes 300.00 USD that arrived late. Review signal only, not proof of wrongdoing."
+HIGHEST_REFUND_PCT,2,M106,Northline Market,"Completed refunds are 25.00% of completed sales (150.00 / 600.00 USD). A further 25.00 USD is pending and not counted. Review signal only, not proof of wrongdoing."
+HIGHEST_REFUND_PCT,3,M102,Cedar Goods,"Completed refunds are 23.53% of completed sales (100.00 / 425.00 USD). Review signal only, not proof of wrongdoing."
+ELEVATED_REFUNDS_WITH_RISK_SIGNAL,1,M104,Harbor Retail,"Refund percentage 41.67% is above the merchant median of 16.04%. Risk level HIGH, latest screening POSSIBLE_MATCH. Review signal only, not proof of wrongdoing."
+ELEVATED_REFUNDS_WITH_RISK_SIGNAL,2,M102,Cedar Goods,"Refund percentage 23.53% is above the merchant median of 16.04%. Risk level MEDIUM, latest screening CONFIRMED_MATCH. Review signal only, not proof of wrongdoing."

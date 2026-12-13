@@ -1,0 +1,33 @@
+{
+  "report_as_of": "2026-03-02",
+  "transactions": {
+    "rows_read": 42,
+    "rows_kept": 36,
+    "rows_set_aside": 6,
+    "set_aside_as_repeats": 2,
+    "set_aside_for_review": 4,
+    "set_aside_reasons": {
+      "EXACT_DUPLICATE": 1,
+      "INVALID_AMOUNT": 1,
+      "INVALID_TYPE": 1,
+      "MISSING_MERCHANT": 1,
+      "REFUND_MERCHANT_MISMATCH": 1,
+      "SUPERSEDED_BY_CORRECTION": 1,
+      "UNKNOWN_MERCHANT": 1
+    },
+    "late_arrivals_kept": [
+      "R005"
+    ],
+    "over_refunded_sales": []
+  },
+  "screenings": {
+    "rows_read": 10,
+    "set_aside": [
+      {
+        "screening_id": "S010",
+        "merchant_id": "M999",
+        "reason": "UNKNOWN_MERCHANT"
+      }
+    ]
+  }
+}
