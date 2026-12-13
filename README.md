@@ -90,7 +90,16 @@ The current script loads all rows into memory and rebuilds the report on each ru
 
 ## Two versions
 
-`src/merchant_activity_v2_scalable.py` is the submitted solution. `src/merchant_activity_v1.py` is an earlier draft, kept for comparison. Both give the same merchant totals on the supplied data, but v1 chooses the latest copy before validating it, so a broken correction can remove a good transaction.
+**Please review v2**, `src/merchant_activity_v2_scalable.py`. The findings, output files and tests all come from it. `src/merchant_activity_v1.py` is my earlier draft, kept to show how the approach changed.
+
+Both give the same merchant totals on the supplied data. They differ in these ways:
+
+| | v1 (draft) | v2 (submitted) |
+| --- | --- | --- |
+| Repeated IDs | Picks the latest copy, then validates it, so a broken correction removes a good transaction | Validates first, then picks the latest valid copy |
+| Late arrivals | Counted but not flagged | Counted and flagged |
+| Set-aside rows | Reason, with a generic note for invalid rows | Reason, source line and the exact problem value |
+| No completed sales | Shows 0% refunds | Leaves the percentage blank |
 
 ## AI use
 
