@@ -239,6 +239,28 @@ def reconcile_transactions(
     return clean, set_aside
 
 
+def find_over_refunded_sales(clean: list[dict]) -> list[dict]:
+    """Return sales whose completed refunds add up to more than the sale."""
+    # reported, not set aside: we can't tell which refund (or the sale) is wrong
+    refunds = defaultdict(list)
+    for row in clean:
+        if row["type"] == "REFUND" and row["status"] == "COMPLETED":
+            refunds[row["original_transaction_id"]].append(row)
+
+    return [
+        {
+            "transaction_id": sale["transaction_id"],
+            "merchant_id": sale["merchant_id"],
+            "sale_usd": str(sale["amount_usd"]),
+            "completed_refunds_usd": str(total(refunds[sale["transaction_id"]])),
+            "refund_ids": [row["transaction_id"] for row in refunds[sale["transaction_id"]]],
+        }
+        for sale in clean
+        if sale["type"] == "SALE"
+        and total(refunds[sale["transaction_id"]]) > sale["amount_usd"]
+    ]
+
+
 def pick_latest_screenings(
     rows: list[dict], merchants: dict[str, list[dict]]
 ) -> tuple[dict[str, dict], list[dict]]:
@@ -421,6 +443,7 @@ def build_run_summary(
             "late_arrivals_kept": [
                 row["transaction_id"] for row in clean if row["late_arrival"] == "YES"
             ],
+            "over_refunded_sales": find_over_refunded_sales(clean),
         },
         "screenings": {
             "rows_read": len(screening_rows),
