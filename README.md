@@ -71,3 +71,6 @@ Both scripts accept `--source-dir` and `--output-dir`; if omitted, they use `sou
 
 The CSV and SQLite schemas vary slightly between versions. Review `set_aside_transactions.csv` and `run_summary.json` alongside the findings so exclusions and data-quality limitations are visible.
 
+## AI Adoption
+
+GitHub Copilot was used to assist with README documentation, suggest code refinements, and evaluate solution design choices and trade-offs. Its use was limited to task-relevant context, with care taken to protect data privacy and code confidentiality.
