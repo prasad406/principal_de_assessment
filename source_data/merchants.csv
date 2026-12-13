@@ -1,0 +1,10 @@
+merchant_id,merchant_name,risk_level,valid_from,valid_to
+M101,Maple Supply,LOW,2025-01-01,
+M102,Cedar Goods,MEDIUM,2025-01-01,
+M103,Blue Peak,LOW,2025-01-01,
+M104,Harbor Retail,HIGH,2025-01-01,
+M105,Juniper Shop,MEDIUM,2025-01-01,
+M106,Northline Market,MEDIUM,2025-01-01,
+M107,Bright Cart,LOW,2025-01-01,
+M108,Westfield Store,LOW,2025-01-01,
+M104,Harbor Retail,MEDIUM,2024-01-01,2024-12-31
